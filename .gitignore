@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# User configurations containing sensitive emails/paths
+config/shortcuts_config.yaml
+
+# Local development files & temporary storages
+.tempmediaStorage/
+.system_generated/
+.idea/
+.vscode/
+*.log

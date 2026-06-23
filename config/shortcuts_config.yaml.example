@@ -1,0 +1,78 @@
+# Gesture Control Application Shortcut Configuration
+# Available Gestures: victory, ok_pinch, open_palm, call_me, point, fist, yo, thumbs_up, center, finger_heart, double_thumbs_up
+#
+# Action types:
+#   "keys"       - Simulate keyboard shortcut (e.g. keys: ["alt", "tab"])
+#   "open"       - Open a URL or application (e.g. target: "https://claude.ai")
+#   "shell"      - Run a shell command (e.g. target: "notepad.exe")
+#   "gmail_send" - Open Gmail compose and auto-send (requires: to, body, optional: subject)
+#   "filter"     - Toggle a camera filter (e.g. filter: "vhs" or filter: "spotlight")
+#   "toggle_camera" - Toggle between desktop show and restoring camera window
+
+gestures:
+  - name: victory
+    action: open
+    target: "spotify:"
+    cooldown: 2.0
+    description: "Open Spotify"
+
+  - name: ok_pinch
+    action: open
+    target: "https://claude.ai"
+    cooldown: 2.0
+    description: "Open Claude"
+
+  - name: open_palm
+    action: keys
+    keys: ["playpause"]
+    cooldown: 1.5
+    description: "Play music on Spotify"
+
+  - name: call_me
+    action: gmail_send
+    to: "recipient@example.com"
+    subject: ""
+    body: "Your email body here"
+    cooldown: 10.0
+    description: "Send email via Gmail"
+
+  - name: point
+    action: keys
+    keys: ["volumemute"]
+    cooldown: 1.5
+    description: "Mute/Unmute audio"
+
+  - name: fist
+    action: toggle_camera
+    cooldown: 1.5
+    description: "Toggle between desktop and camera preview"
+
+  - name: yo
+    action: filter
+    filter: "vhs"
+    cooldown: 2.0
+    description: "Toggle VHS camera filter with chromatic aberration and scanlines"
+
+  - name: thumbs_up
+    action: open
+    target: "https://meet.google.com/tzx-yxfd-fxi"
+    cooldown: 2.0
+    description: "Open Google Meet"
+
+  - name: center
+    action: filter
+    filter: "dithering"
+    cooldown: 2.0
+    description: "Toggle Floyd-Steinberg dithering filter"
+
+  - name: finger_heart
+    action: open
+    target: "C:/Users/YOUR_USERNAME/Downloads/by my side.mp3"
+    cooldown: 2.0
+    description: "Play audio file from Downloads"
+
+  - name: double_thumbs_up
+    action: keys
+    keys: ["win", "printscreen"]
+    cooldown: 2.0
+    description: "Screenshot the screen"
